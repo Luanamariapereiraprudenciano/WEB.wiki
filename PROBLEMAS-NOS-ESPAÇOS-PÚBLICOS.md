@@ -9,4 +9,12 @@ Faltas de lazer e oportunidades:
 *Aqui em CV existem poucas oportunidades de empregos, não possuem jovem aprendiz, são maus renumerados e muitos não são empregados da forma correta 
 (sem registro ou contrato).
 
+|   Descrição         |   Entrada                  |    Saída                 |  Pré-Condição               |
+| -------------       | -------------              | -------------            | -------------               |
+| Cadastro do usuário |Nome, e-mail, idade e senha | Conta do usuário criada  | O sistema deve estar online |
+
+|   Descrição   |     Entrada   |     Saída     | Pré-Condição  |
+| Recomendações de Assuntos e Grupos  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
