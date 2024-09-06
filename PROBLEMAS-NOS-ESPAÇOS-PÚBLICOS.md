@@ -14,4 +14,5 @@ Faltas de lazer e oportunidades:
 | Cadastro do usuário |Nome, e-mail, idade e senha | Conta do usuário criada  | O sistema deve estar online |
 | Recomendações de Assuntos e Grupos  | Página inicial dos assuntos | Sala de bate-papo  | Sistema deve estar online  |
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FReddit&psig=AOvVaw1r39j6ZyrQsjWAFWBorYeh&ust=1725711381168000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMCf24CmrogDFQAAAAAdAAAAABAE)
+![Reddit_screenshot](https://github.com/user-attachments/assets/211c3ada-f09b-44fd-bdcf-73e01398d7b6)
+
