@@ -12,9 +12,5 @@ Faltas de lazer e oportunidades:
 |   Descrição         |   Entrada                  |    Saída                 |  Pré-Condição               |
 | -------------       | -------------              | -------------            | -------------               |
 | Cadastro do usuário |Nome, e-mail, idade e senha | Conta do usuário criada  | O sistema deve estar online |
-
-|   Descrição   |     Entrada   |     Saída     | Pré-Condição  |
-| Recomendações de Assuntos e Grupos  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
+| Recomendações de Assuntos e Grupos  | Página inicial dos assuntos | Sala de bate-papo  | Sistema deve estar online  |
 
