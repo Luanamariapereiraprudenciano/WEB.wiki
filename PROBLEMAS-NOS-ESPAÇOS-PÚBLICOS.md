@@ -24,7 +24,7 @@ Requisitos não funcionais:
 
 |   Tipo       |   Descrição                | 
 | ------------ | -------------                                 
-| Visibilidade |   |
-| Segurança    | Página inicial dos assuntos |
+| Visibilidade | Aba de pesquisa, Recomendações de grupos em quadradinhos com imagem, é só clicar para entrar.  |
+| Segurança    | Ter uma senha criptografada para acessar toda vez |
 
 
