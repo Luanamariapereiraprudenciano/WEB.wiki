@@ -9,6 +9,8 @@ Faltas de lazer e oportunidades:
 *Aqui em CV existem poucas oportunidades de empregos, não possuem jovem aprendiz, são maus renumerados e muitos não são empregados da forma correta 
 (sem registro ou contrato).
 
+Requisitos funcionais:
+
 |   Descrição         |   Entrada                  |    Saída                 |  Pré-Condição               |
 | -------------       | -------------              | -------------            | -------------               |
 | Cadastro do usuário |Nome, e-mail, idade e senha | Conta do usuário criada  | O sistema deve estar online |
@@ -18,9 +20,11 @@ Faltas de lazer e oportunidades:
 
 Uma demonstração de como seria.
 
+Requisitos não funcionais:
+
 |   Tipo       |   Descrição                | 
-| -------------       | -------------                                 |
-| |Nome, e-mail, idade e senha | Conta do usuário criada  |
-| Recomendações de Assuntos e Grupos  | Página inicial dos assuntos 
+| ------------ | -------------                                 
+| Visibilidade |   |
+| Segurança    | Página inicial dos assuntos |
 
 
