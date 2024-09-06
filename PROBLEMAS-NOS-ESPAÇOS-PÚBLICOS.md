@@ -18,3 +18,9 @@ Faltas de lazer e oportunidades:
 
 Uma demonstração de como seria.
 
+|   Tipo       |   Descrição                | 
+| -------------       | -------------                                 |
+| |Nome, e-mail, idade e senha | Conta do usuário criada  |
+| Recomendações de Assuntos e Grupos  | Página inicial dos assuntos 
+
+
