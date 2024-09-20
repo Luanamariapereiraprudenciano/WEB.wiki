@@ -18,6 +18,8 @@ Requisitos funcionais:
 
 ![Reddit_screenshot](https://github.com/user-attachments/assets/211c3ada-f09b-44fd-bdcf-73e01398d7b6)
 
+
+
 Uma demonstração de como seria.
 
 Requisitos não funcionais:
