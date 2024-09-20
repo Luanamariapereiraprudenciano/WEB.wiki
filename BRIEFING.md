@@ -10,9 +10,9 @@
 
 * OBJETIVO: Um site de bate papo de assuntos variados e recomendações de atividades e eventos de lazer na cidade.
 
-* EMPRESAS CONCORRENTES: 
+* EMPRESAS CONCORRENTES: Adriano Lange, Portal Cidade, Reddit.
 
-* REFERÊNCIAS:
+* REFERÊNCIAS: Twitter, Reddit, Instagram . Pegamos referencia de aparência e de como o site poderia funcionar.
 
 * PRAZO DE LANÇAMENTO: 19/11/2024
 
